@@ -1,0 +1,49 @@
+# KiCad local settings, locks, recovery files and automatic backups
+*.kicad_prl
+*.lck
+_autosave-*
+_auto_saved_files_
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+*.kicad_sym-bak
+*.kicad_mod-bak
+fp-info-cache
+
+# Local build tree, downloaded parts data and simulation work directories
+/build/
+
+# JLCPCB plugin database and duplicate exports. Assembly sources live in assembly/.
+/*/jlcpcb/
+
+# Keep packaged releases and fabrication notes, omit loose plot and drill outputs.
+/*/fabrication/*/*
+!/*/fabrication/*/README.txt
+
+# Raw ngspice traces. Keep summary tables, plots, models and provenance.
+/simulation/results/*.csv
+!/simulation/results/summary.csv
+!/simulation/results/transistor_comparison.csv
+/simulation/driver/results/*.csv.gz
+/simulation/**/*.raw
+/simulation/**/*.log
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS and editor temporary files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~

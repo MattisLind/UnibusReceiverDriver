@@ -1,0 +1,215 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator kicad_symbol_editor)
+  (symbol "SN74LVC04APW"
+    (pin_names (offset .508))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U" (at 0 6.35 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "SN74LVC04APW" (at 0 -6.35 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc04a.pdf"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "Description" "TI hex LVC inverter; use 3.3 V supply; 5.5 V tolerant inputs"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (symbol "SN74LVC04APW_1_1"
+      (polyline
+        (pts (xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81))
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+      (circle (center 4.445 0) (radius .635) (stroke (width .254) (type default)) (fill (type background)))
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin output line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "Y" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    )
+    (symbol "SN74LVC04APW_2_1"
+      (polyline
+        (pts (xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81))
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+      (circle (center 4.445 0) (radius .635) (stroke (width .254) (type default)) (fill (type background)))
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin output line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "Y" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+    )
+    (symbol "SN74LVC04APW_3_1"
+      (polyline
+        (pts (xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81))
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+      (circle (center 4.445 0) (radius .635) (stroke (width .254) (type default)) (fill (type background)))
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27))))
+      )
+      (pin output line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "Y" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27))))
+      )
+    )
+    (symbol "SN74LVC04APW_4_1"
+      (polyline
+        (pts (xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81))
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+      (circle (center 4.445 0) (radius .635) (stroke (width .254) (type default)) (fill (type background)))
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "9" (effects (font (size 1.27 1.27))))
+      )
+      (pin output line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "Y" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27))))
+      )
+    )
+    (symbol "SN74LVC04APW_5_1"
+      (polyline
+        (pts (xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81))
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+      (circle (center 4.445 0) (radius .635) (stroke (width .254) (type default)) (fill (type background)))
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "11" (effects (font (size 1.27 1.27))))
+      )
+      (pin output line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "Y" (effects (font (size 1.27 1.27))))
+        (number "10" (effects (font (size 1.27 1.27))))
+      )
+    )
+    (symbol "SN74LVC04APW_6_1"
+      (polyline
+        (pts (xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81))
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+      (circle (center 4.445 0) (radius .635) (stroke (width .254) (type default)) (fill (type background)))
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "13" (effects (font (size 1.27 1.27))))
+      )
+      (pin output line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "Y" (effects (font (size 1.27 1.27))))
+        (number "12" (effects (font (size 1.27 1.27))))
+      )
+    )
+    (symbol "SN74LVC04APW_7_1"
+      (rectangle
+        (start -3.81 3.81)
+        (end 3.81 -3.81)
+        (stroke (width .254) (type default))
+        (fill (type background))
+      )
+      (pin power_in line
+        (at 0 6.35 270)
+        (length 2.54)
+        (name "VCC" (effects (font (size 1.27 1.27))))
+        (number "14" (effects (font (size 1.27 1.27))))
+      )
+      (pin power_in line
+        (at 0 -6.35 90)
+        (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27))))
+      )
+    )
+  )
+  (symbol "TLV431AIDBZR"
+    (pin_names (offset 0) (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U" (at 5.08 2.54 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "TLV431AIDBZR" (at 5.08 0 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv431.pdf"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (symbol "TLV431AIDBZR_0_1"
+      (polyline
+        (pts (xy -1.27 -1.27) (xy 1.27 -1.27) (xy 0 1.27) (xy -1.27 -1.27))
+        (stroke (width 0.254) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts (xy -1.27 0.635) (xy -1.27 1.27) (xy 1.27 1.27) (xy 1.27 1.905))
+        (stroke (width 0.254) (type default))
+        (fill (type none))
+      )
+      (polyline (pts (xy 0 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
+      (polyline (pts (xy 0 -1.27) (xy 0 -2.54)) (stroke (width 0) (type default)) (fill (type none)))
+      (polyline (pts (xy -2.54 0) (xy -0.635 0)) (stroke (width 0) (type default)) (fill (type none)))
+    )
+    (symbol "TLV431AIDBZR_1_1"
+      (pin input line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "REF" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 0 5.08 270)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 0 -5.08 90)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+    )
+  )
+)

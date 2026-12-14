@@ -1,0 +1,9 @@
+Reference,LCSC Part #,KiCad angle,Supplier zero correction,CPL angle,Status,Basis
+Q1,C8545,0.0,180,180.0,Lead-axis verified,https://easyeda.com/api/products/C8545/components?version=6.4.19.5
+Q2,C8545,0.0,180,180.0,Lead-axis verified,https://easyeda.com/api/products/C8545/components?version=6.4.19.5
+Q3,C8545,0.0,180,180.0,Lead-axis verified,https://easyeda.com/api/products/C8545/components?version=6.4.19.5
+Q4,C8545,0.0,180,180.0,Lead-axis verified,https://easyeda.com/api/products/C8545/components?version=6.4.19.5
+R1,C25744,90.0,0,90.0,Non-polarized,Non-polarized passive
+R2,C25744,90.0,0,90.0,Non-polarized,Non-polarized passive
+R3,C25744,90.0,0,90.0,Non-polarized,Non-polarized passive
+R4,C25744,90.0,0,90.0,Non-polarized,Non-polarized passive

@@ -1,0 +1,749 @@
+{
+  "checked_date": "2026-11-28",
+  "timezone": "Europe/Oslo",
+  "currency": "USD",
+  "status": "Review only. D1 C3040452 selected by user. PCB and production BOM updates paused by user.",
+  "selected_pending_application": {
+    "D1": "C3040452"
+  },
+  "candidates": [
+    {
+      "lcsc_code": "C48586730",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C48586730.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C48586730",
+      "lcsc": {
+        "mpn": "TPZTLV431AFTA",
+        "brand": "TECH PUBLIC",
+        "package": "SOT-23",
+        "stock": 1910,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/66a33604c42169ae22a2daeefd871b8c.pdf?productCode=C48586730",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 5,
+            "productPrice": "0.0811",
+            "discountPrice": "0.0771"
+          },
+          {
+            "ladder": 50,
+            "productPrice": "0.0636",
+            "discountPrice": "0.0605"
+          },
+          {
+            "ladder": 150,
+            "productPrice": "0.0549",
+            "discountPrice": "0.0522"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0483",
+            "discountPrice": "0.0459"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0431",
+            "discountPrice": "0.0410"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0404",
+            "discountPrice": "0.0384"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "84e492d4477b41d1a8ee4b431aefde1a8a21099c56ccdaf3ed55bbdcc79b7e32",
+      "jlc": {
+        "componentModelEn": "TPZTLV431AFTA",
+        "componentBrandEn": "TECH PUBLIC",
+        "componentSpecificationEn": "SOT-23",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 1911,
+        "canPresaleNumber": 1644,
+        "initialPrice": 0.0804
+      },
+      "jlc_source_sha256": "dd464e2086adee6b8454901522ee2f99d029a2d755ab9e792628e1f55a383436"
+    },
+    {
+      "lcsc_code": "C54973433",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C54973433.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C54973433",
+      "lcsc": {
+        "mpn": "SN74LVC1G04DBVR(AT)",
+        "brand": "AOTE",
+        "package": "SOT-23-5",
+        "stock": 7160,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/751b2ee913782d7ec0099af7024f037f.pdf?productCode=C54973433",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 20,
+            "productPrice": "0.0377",
+            "discountPrice": "0.0377"
+          },
+          {
+            "ladder": 200,
+            "productPrice": "0.0297",
+            "discountPrice": "0.0297"
+          },
+          {
+            "ladder": 600,
+            "productPrice": "0.0258",
+            "discountPrice": "0.0258"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0228",
+            "discountPrice": "0.0228"
+          },
+          {
+            "ladder": 9000,
+            "productPrice": "0.0204",
+            "discountPrice": "0.0204"
+          },
+          {
+            "ladder": 21000,
+            "productPrice": "0.0192",
+            "discountPrice": "0.0192"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "0c80ba8d8499c8b29f02996a27315979a3353fa0f2cd46796ddfd17feb11c12f",
+      "jlc": {
+        "componentModelEn": "SN74LVC1G04DBVR(AT)",
+        "componentBrandEn": "AOTE",
+        "componentSpecificationEn": "SOT-23-5",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 7174,
+        "canPresaleNumber": 7169,
+        "initialPrice": 0.0375
+      },
+      "jlc_source_sha256": "ac73563d3df594c87be3f061fb7c9a2ceb210eafa3487f9d38f229fa78d39ca7"
+    },
+    {
+      "lcsc_code": "C7502705",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C7502705.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C7502705",
+      "lcsc": {
+        "mpn": "BAT54W",
+        "brand": "R+O",
+        "package": "SOD-123",
+        "stock": 104400,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ff1378297995998b12f7103bcafc2a22.pdf?productCode=C7502705",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0083",
+            "discountPrice": "0.0078"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0074",
+            "discountPrice": "0.0069"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0067",
+            "discountPrice": "0.0063"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0064",
+            "discountPrice": "0.0060"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0062",
+            "discountPrice": "0.0058"
+          },
+          {
+            "ladder": 51000,
+            "productPrice": "0.0060",
+            "discountPrice": "0.0056"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "7500a2bed5eb6e856cededf9e18d1c9a235a27b5ed4ffc9bd87b0926843fd3cb",
+      "jlc": {
+        "componentModelEn": "BAT54W",
+        "componentBrandEn": "hongjiacheng",
+        "componentSpecificationEn": "SOD-123",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 106373,
+        "canPresaleNumber": 104263,
+        "initialPrice": 0.0082
+      },
+      "jlc_source_sha256": "352a99b2b1775a3015074b1f7d42f26bba115aaf34082299bb5bdaacf57cdf63"
+    },
+    {
+      "lcsc_code": "C2926171",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C2926171.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C2926171",
+      "lcsc": {
+        "mpn": "BAT54",
+        "brand": "FOSAN",
+        "package": "SOT-23",
+        "stock": 55400,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6b19181d84b643bbfb66f1a4569e68a8.pdf?productCode=C2926171",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0094",
+            "discountPrice": "0.0090"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0075",
+            "discountPrice": "0.0072"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0058",
+            "discountPrice": "0.0056"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0052",
+            "discountPrice": "0.0050"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0047",
+            "discountPrice": "0.0045"
+          },
+          {
+            "ladder": 51000,
+            "productPrice": "0.0044",
+            "discountPrice": "0.0042"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "597d20b4ad7ed442cb47d4cf1ca70936c45fc34213573d0a8fde619a69e2811b",
+      "jlc": {
+        "componentModelEn": "BAT54",
+        "componentBrandEn": "FOSAN",
+        "componentSpecificationEn": "SOT-23",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 55414,
+        "canPresaleNumber": 55287,
+        "initialPrice": 0.0093
+      },
+      "jlc_source_sha256": "4af694da67cb349916aabbe3c370316baeb8fc4825aabb79ee4ace42e188bb8b"
+    },
+    {
+      "lcsc_code": "C55125707",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C55125707.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C55125707",
+      "lcsc": {
+        "status": "Exact product detail unavailable (404). No LCSC price or datasheet verified."
+      },
+      "jlc": {
+        "componentModelEn": "BAT54HT1G",
+        "componentBrandEn": "TDD",
+        "componentSpecificationEn": "SOD-323",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 8505,
+        "canPresaleNumber": 8475,
+        "initialPrice": 0.0072
+      },
+      "jlc_source_sha256": "651a5fd81dab1b7d13d03b9c3c4cf8334f58555fab8e2358987584e0a6f136b4"
+    },
+    {
+      "lcsc_code": "C3040452",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C3040452.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C3040452",
+      "lcsc": {
+        "mpn": "BAT54WS",
+        "brand": "FUXINSEMI",
+        "package": "SOD-323(SC-90)",
+        "stock": 68200,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e1cb8654e3c1892905e5735e2c2fdc32.pdf?productCode=C3040452",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0128",
+            "discountPrice": "0.0109"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0103",
+            "discountPrice": "0.0088"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0085",
+            "discountPrice": "0.0073"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0077",
+            "discountPrice": "0.0066"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0070",
+            "discountPrice": "0.0060"
+          },
+          {
+            "ladder": 51000,
+            "productPrice": "0.0066",
+            "discountPrice": "0.0057"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "089ba0a5941769a176df05fcd332c3783d3ab580c4a596575ec931804410f468",
+      "jlc": {
+        "componentModelEn": "BAT54WS",
+        "componentBrandEn": "FUXINSEMI",
+        "componentSpecificationEn": "SOD-323(SC-90)",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 68217,
+        "canPresaleNumber": 67262,
+        "initialPrice": 0.0128
+      },
+      "jlc_source_sha256": "086f5b5e2c08bc673987a86ffc3c91b6d0c158510a619f10f37e1ac0b711bda1"
+    },
+    {
+      "lcsc_code": "C7502694",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C7502694.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C7502694",
+      "lcsc": {
+        "mpn": "BAT54WS",
+        "brand": "R+O",
+        "package": "SOD-323",
+        "stock": 5700,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/7faa091588ad02f4716f52e384e3baab.pdf?productCode=C7502694",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0128",
+            "discountPrice": "0.0119"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0108",
+            "discountPrice": "0.0101"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0077",
+            "discountPrice": "0.0072"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0070",
+            "discountPrice": "0.0066"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0064",
+            "discountPrice": "0.0060"
+          },
+          {
+            "ladder": 51000,
+            "productPrice": "0.0061",
+            "discountPrice": "0.0057"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "0003f31fde90342137f4c4f90144690ba0a4281a4f64539b7b51bbd1b4484b10",
+      "jlc": {
+        "componentModelEn": "BAT54WS",
+        "componentBrandEn": "hongjiacheng",
+        "componentSpecificationEn": "SOD-323",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 13314,
+        "canPresaleNumber": 9112,
+        "initialPrice": 0.0127
+      },
+      "jlc_source_sha256": "6809e0fc2cee1737fe7f15ad338bc4bdc9f78ffece06395b0ddd57127de4aa17"
+    },
+    {
+      "lcsc_code": "C56765",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C56765.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C56765",
+      "lcsc": {
+        "mpn": "TLV431AIDBZR",
+        "brand": "TI",
+        "package": "SOT-23",
+        "stock": 33760,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/1f0b6b30afca4cb79b547decc5f49aec.pdf?productCode=C56765",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 5,
+            "productPrice": "0.1311",
+            "discountPrice": "0.1311"
+          },
+          {
+            "ladder": 50,
+            "productPrice": "0.1017",
+            "discountPrice": "0.1017"
+          },
+          {
+            "ladder": 150,
+            "productPrice": "0.0870",
+            "discountPrice": "0.0870"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0760",
+            "discountPrice": "0.0760"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0708",
+            "discountPrice": "0.0708"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0664",
+            "discountPrice": "0.0664"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "2fb51cc0bc4226266b1a1c0c6299fc2e99e2b36e25719c4c7b049267d5ea3747",
+      "jlc": {
+        "componentModelEn": "TLV431AIDBZR",
+        "componentBrandEn": "Texas Instruments",
+        "componentSpecificationEn": "SOT-23",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 33761,
+        "canPresaleNumber": 33562,
+        "initialPrice": 0.13
+      },
+      "jlc_source_sha256": "61a48f68142233cd7c1a7daf56c7753787d0e63302edec9eb9b19adfadec950f"
+    },
+    {
+      "lcsc_code": "C7827",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C7827.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C7827",
+      "lcsc": {
+        "mpn": "SN74LVC1G04DBVR",
+        "brand": "TI",
+        "package": "SOT-23-5",
+        "stock": 123930,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/cbb5b11e6f66448a899553349c0f7b2e.pdf?productCode=C7827",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 10,
+            "productPrice": "0.0651",
+            "discountPrice": "0.0651"
+          },
+          {
+            "ladder": 100,
+            "productPrice": "0.0513",
+            "discountPrice": "0.0513"
+          },
+          {
+            "ladder": 300,
+            "productPrice": "0.0441",
+            "discountPrice": "0.0441"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0383",
+            "discountPrice": "0.0383"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0362",
+            "discountPrice": "0.0362"
+          },
+          {
+            "ladder": 9000,
+            "productPrice": "0.0348",
+            "discountPrice": "0.0348"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "30e13399eb5c3621fc41aa367e7fe95a459660e30a0d502b34c71df728885686",
+      "jlc": {
+        "componentModelEn": "SN74LVC1G04DBVR",
+        "componentBrandEn": "Texas Instruments",
+        "componentSpecificationEn": "SOT-23-5",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 126336,
+        "canPresaleNumber": 124999,
+        "initialPrice": 0.0647
+      },
+      "jlc_source_sha256": "f345f0ff500c148c69b215ebf68d3160b3d2e06149f2549e4bcba9f6e70f47ea"
+    },
+    {
+      "lcsc_code": "C124205",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C124205.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C124205",
+      "lcsc": {
+        "mpn": "BAT54WS-7-F",
+        "brand": "DIODES",
+        "package": "SOD-323",
+        "stock": 43130,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ae1de730e539e7c2ce35366c970d58e6.pdf?productCode=C124205",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 5,
+            "productPrice": "0.1053",
+            "discountPrice": "0.1053"
+          },
+          {
+            "ladder": 50,
+            "productPrice": "0.0869",
+            "discountPrice": "0.0869"
+          },
+          {
+            "ladder": 150,
+            "productPrice": "0.0775",
+            "discountPrice": "0.0775"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0698",
+            "discountPrice": "0.0698"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0598",
+            "discountPrice": "0.0598"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0579",
+            "discountPrice": "0.0579"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "d964bbf3fa75bbb06c811fc60db4b92edfcadd26d338d8b3374e84846f1f095d",
+      "jlc": {
+        "componentModelEn": "BAT54WS-7-F",
+        "componentBrandEn": "Diodes Incorporated",
+        "componentSpecificationEn": "SOD-323",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 43130,
+        "canPresaleNumber": 41857,
+        "initialPrice": 0.1044
+      },
+      "jlc_source_sha256": "54795380f238592026a963ef941487d0a3d79e9a54653f9caaea40802460389a"
+    },
+    {
+      "lcsc_code": "C8545",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C8545.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C8545",
+      "lcsc": {
+        "mpn": "2N7002",
+        "brand": "JSCJ",
+        "package": "SOT-23",
+        "stock": 4967450,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a141b8bd86b14475955ac8c4d3eea0a8.pdf?productCode=C8545",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0153",
+            "discountPrice": "0.0153"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0116",
+            "discountPrice": "0.0116"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0099",
+            "discountPrice": "0.0099"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0087",
+            "discountPrice": "0.0087"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0082",
+            "discountPrice": "0.0082"
+          },
+          {
+            "ladder": 51000,
+            "productPrice": "0.0078",
+            "discountPrice": "0.0078"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "85005d6738b61847380f6d8e2f36207c9bfa67a2a034d0cfa092dc11474c2796",
+      "jlc": {
+        "componentModelEn": "2N7002",
+        "componentBrandEn": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+        "componentSpecificationEn": "SOT-23",
+        "componentLibraryType": "base",
+        "overseasStockCount": 5601095,
+        "canPresaleNumber": 5427074,
+        "initialPrice": 0.0152
+      },
+      "jlc_source_sha256": "4902cfca241b73d881ca5e2ccf5451dfca9fae3b2327dd9960f5af3a32a60ca3"
+    },
+    {
+      "lcsc_code": "C916396",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C916396.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C916396",
+      "lcsc": {
+        "mpn": "2N7002",
+        "brand": "JSMSEMI",
+        "package": "SOT-23",
+        "stock": 997050,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/fb893faa5e47d98c997506ffec3ddbd5.pdf?productCode=C916396",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0112",
+            "discountPrice": "0.0112"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0086",
+            "discountPrice": "0.0086"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0071",
+            "discountPrice": "0.0071"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0064",
+            "discountPrice": "0.0064"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0058",
+            "discountPrice": "0.0058"
+          }
+        ]
+      },
+      "lcsc_source_sha256": "1ee5d940052bf10b8bef6dbcc16660bcc2b735b6b955d60f90cd00141b44f5a4",
+      "jlc": {
+        "componentModelEn": "2N7002",
+        "componentBrandEn": "JSMSEMI",
+        "componentSpecificationEn": "SOT-23",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 1002661,
+        "canPresaleNumber": 998826,
+        "initialPrice": 0.0134
+      },
+      "jlc_source_sha256": "a436920c6d6376d2595c85dc33dd188dc7edf60e0f1a5a0d8596853a8646a7d1"
+    },
+    {
+      "lcsc_code": "C22400355",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C22400355.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/ALJ-BC817/C22400355",
+      "lcsc": {
+        "mpn": "BC817",
+        "brand": "ALJ",
+        "package": "SOT-23",
+        "stock": 0,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/8759e598b4d60406afac6ee4409b8360.pdf?productCode=C22400355",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0117",
+            "discountPrice": "0.0117"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0090",
+            "discountPrice": "0.0090"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0079",
+            "discountPrice": "0.0079"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0071",
+            "discountPrice": "0.0071"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0063",
+            "discountPrice": "0.0063"
+          },
+          {
+            "ladder": 51000,
+            "productPrice": "0.0058",
+            "discountPrice": "0.0058"
+          }
+        ]
+      },
+      "jlc": {
+        "componentModelEn": "BC817",
+        "componentBrandEn": "ALJ",
+        "componentSpecificationEn": "SOT-23",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 2428,
+        "canPresaleNumber": 0,
+        "initialPrice": 0.009
+      },
+      "assessment": "Not selected: zero currently orderable; generic gain grade and higher specified typical collector capacitance, no exact transient qualification.",
+      "datasheet_sha256": "7f1462ae30680a6f7299ee9a1abba6ad25ba67194156bfd8f986b856e08477fb",
+      "lcsc_source_sha256": "662d9850f847a7ffc0cf8b19322e55a693824826201b49472da7e6a328e4b55b",
+      "jlc_source_sha256": "d2fc4cab0a51be38cec61422a4c6b840a2a4870cbeb8bc40cb3efebcc7fe2767"
+    },
+    {
+      "lcsc_code": "C2926190",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C2926190.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/FOSAN-BC81740/C2926190",
+      "lcsc": {
+        "mpn": "BC817-40",
+        "brand": "FOSAN",
+        "package": "SOT-23",
+        "stock": 155450,
+        "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/45ebd77d8051829028458b711ecc0def.pdf?productCode=C2926190",
+        "unit_price_tiers_usd": [
+          {
+            "ladder": 50,
+            "productPrice": "0.0129",
+            "discountPrice": "0.0123"
+          },
+          {
+            "ladder": 500,
+            "productPrice": "0.0100",
+            "discountPrice": "0.0095"
+          },
+          {
+            "ladder": 3000,
+            "productPrice": "0.0092",
+            "discountPrice": "0.0088"
+          },
+          {
+            "ladder": 6000,
+            "productPrice": "0.0082",
+            "discountPrice": "0.0078"
+          },
+          {
+            "ladder": 24000,
+            "productPrice": "0.0074",
+            "discountPrice": "0.0071"
+          },
+          {
+            "ladder": 51000,
+            "productPrice": "0.0069",
+            "discountPrice": "0.0066"
+          }
+        ]
+      },
+      "jlc": {
+        "componentModelEn": "BC817-40",
+        "componentBrandEn": "FOSAN",
+        "componentSpecificationEn": "SOT-23",
+        "componentLibraryType": "expand",
+        "overseasStockCount": 155637,
+        "canPresaleNumber": 155549,
+        "initialPrice": 0.0128
+      },
+      "assessment": "Prototype candidate; -40 gain grade, 10 pF typical collector capacitance. No exact FOSAN transient model; see separate sensitivity report, not qualified production timing.",
+      "datasheet_sha256": "4246e9b427d9d477c19e99c14fa72e0361e417079e934c8c89f8c7a8b9ab44a5",
+      "lcsc_source_sha256": "7a8218c75bfa3d24a297e6b18ed1242149414e46390278d0656cf996314c495e",
+      "jlc_source_sha256": "99cfae5854cc3767df451bf9d0bc453e9e2cf08cb31bff76166db3a9c1cd3ec9"
+    }
+  ],
+  "notes": [
+    "LCSC retail stock/prices and JLCPCB assembly stock/prices are different inventories/quotations.",
+    "Tier productPrice excludes optional discountPrice; neither includes assembly, Extended setup, freight or taxes.",
+    "JLC componentLibraryType base=Basic, expand=Extended.",
+    "No stock reserved and no order placed."
+  ]
+}

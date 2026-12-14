@@ -1,0 +1,5 @@
+* BC817-16: model from local LTspice standard.bjt, accessed 2026-11-28.
+* BC817-25/-40, BC546B and 2N2369 tagged NXP; BC817-16 tagged Rohm.
+* Rating/manufacturer metadata removed; BJT renamed for comparison.
+.model NPN_GENERIC NPN(Is=250.00E-15 Bf=204.8 Vaf=100 Ikf=2 Ise=250.00E-15 Ne=1.4602 Br=34.771 Var=100 Ikr=1.9204 Isc=32.139E-12 Nc=1.4582 Nk=.95449 Re=.11 Rb=2.2167 Rc=.20594 Cje=140.16E-12 Mje=.34085 Cjc=22.788E-12 Mjc=.41739 Tf=993.07E-12 Xtf=116.12 Vtf=18.131 Itf=28.198 Tr=108.22E-9 Xtb=1.5000)
+.model BAT54 D(Is=.1u Rs=2.2 N=1 Cjo=12p M=.3 Eg=.69 Xti=2)

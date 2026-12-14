@@ -1,0 +1,23 @@
+2N7002 driver exploration / unibus_200p
+.include models/2N7002-family.lib
+.temp 25
+Vcmd cmd 0 PULSE(0 3.3 5e-07 2e-09 2e-09 1.998e-06 10u)
+Rdrive cmd gate 25
+Rpulldown gate 0 10k
+Vcurrent bus drain 0
+M1 drain gate 0 0 2N7002
+Vterm term 0 5
+Rup1 term bus 178
+Rdn1 bus 0 383
+Rup2 term bus 178
+Rdn2 bus 0 383
+Cbus bus 0 200p
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.control
+set wr_singlescale
+set wr_vecnames
+tran .1n 7u
+wrdata results/nominal-standalone.txt v(cmd) v(gate) v(bus) i(Vcurrent)
+quit
+.endc
+.end

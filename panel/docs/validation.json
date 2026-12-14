@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "four_receivers": true,
+  "nexperia_retained": true,
+  "quad_driver": true,
+  "smt_placements": 80,
+  "electrically_isolated_carriers": 5,
+  "copied_layouts_preserved": [
+    "RX1",
+    "RX2",
+    "RX3",
+    "RX4",
+    "DRV"
+  ],
+  "original_receiver_copper_preserved": true,
+  "mouse_bite_holes": 50,
+  "tooling_holes": 3,
+  "fiducials": 3,
+  "panel_mm": [
+    72.8,
+    70.0
+  ],
+  "native_erc_drc_parity": "zero violations for receiver, driver and panel"
+}

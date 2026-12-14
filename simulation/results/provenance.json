@@ -1,0 +1,11 @@
+{
+  "simulator": "******\n** ngspice-47 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2026, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html\n******\n",
+  "model_limits": "LTspice NXP-tagged BC817-25 family model; TI logic model typical at 25 C; ideal reference; assumed layout capacitance.",
+  "cases": 28,
+  "model_sha256": {
+    "models/generic_3904.lib": "75c932b55bb31c9cef880f5d004c3a3fca3f3e54fef71e9181c41ad723b6bcad",
+    "models/SN74LVC04A.cir": "019ef852d57139174dfd1d3b3ee05f69f0ef8e5dbec561d64abb5ece348f9f26",
+    "models/discrete.lib": "cac5ce1293b929e03ae47540e3c20d791e82aec814f31fc971e37dfc5fce388a",
+    "models/README.md": "21b524c8cec83fca42deabfd541d6fedf17fabb21b3919167f360946f902ed53"
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "revision": "D",
+  "checked_date": "2026-11-28",
+  "minimum_orderable_selected": 10000,
+  "minimum_orderable_exceptions": {
+    "C48586730": {
+      "minimum": 1000,
+      "reason": "User-selected low-cost reference; 1644 orderable at review, sufficient for prototype."
+    },
+    "C54973433": {
+      "minimum": 5000,
+      "reason": "User-selected low-cost inverter; 7169 orderable at review."
+    }
+  },
+  "references": {
+    "C101": "C1525",
+    "Q101": "C39828",
+    "C102": "C1525",
+    "Q102": "C39828",
+    "U101": "C54973433",
+    "U102": "C48586730",
+    "R107": "C25091",
+    "C103": "C52923",
+    "R105": "C11702",
+    "R108": "C11702",
+    "D101": "C3040452",
+    "R102": "C25087",
+    "R104": "C25076",
+    "R109": "C25905",
+    "R101": "C25079",
+    "R103": "C25130",
+    "Q103": "C39828",
+    "R106": "C25917",
+    "C201": "C1525",
+    "Q201": "C39828",
+    "C202": "C1525",
+    "Q202": "C39828",
+    "U201": "C54973433",
+    "U202": "C48586730",
+    "R207": "C25091",
+    "C203": "C52923",
+    "R205": "C11702",
+    "R208": "C11702",
+    "D201": "C3040452",
+    "R202": "C25087",
+    "R204": "C25076",
+    "R209": "C25905",
+    "R201": "C25079",
+    "R203": "C25130",
+    "Q203": "C39828",
+    "R206": "C25917",
+    "C301": "C1525",
+    "Q301": "C39828",
+    "C302": "C1525",
+    "Q302": "C39828",
+    "U301": "C54973433",
+    "U302": "C48586730",
+    "R307": "C25091",
+    "C303": "C52923",
+    "R305": "C11702",
+    "R308": "C11702",
+    "D301": "C3040452",
+    "R302": "C25087",
+    "R304": "C25076",
+    "R309": "C25905",
+    "R301": "C25079",
+    "R303": "C25130",
+    "Q303": "C39828",
+    "R306": "C25917",
+    "C401": "C1525",
+    "Q401": "C39828",
+    "C402": "C1525",
+    "Q402": "C39828",
+    "U401": "C54973433",
+    "U402": "C48586730",
+    "R407": "C25091",
+    "C403": "C52923",
+    "R405": "C11702",
+    "R408": "C11702",
+    "D401": "C3040452",
+    "R402": "C25087",
+    "R404": "C25076",
+    "R409": "C25905",
+    "R401": "C25079",
+    "R403": "C25130",
+    "Q403": "C39828",
+    "R406": "C25917",
+    "R501": "C25744",
+    "R502": "C25744",
+    "Q504": "C8545",
+    "R503": "C25744",
+    "Q503": "C8545",
+    "R504": "C25744",
+    "Q501": "C8545",
+    "Q502": "C8545"
+  },
+  "parts": {
+    "C1525": {
+      "value": "100n",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 27737403,
+      "orderable_qty": 19988022,
+      "jlc_url": "https://jlcpcb.com/partdetail/SamsungElectroMechanics-CL05B104KO5NNNC/C1525",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C1525.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf",
+      "source_sha256": "2dc1ea666ef8c5f66a5dd82eb1d5081e5a00b94df2ed28351ebc89ea4f873d07",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C39828": {
+      "value": "BC817-25",
+      "manufacturer": "Nexperia",
+      "mpn": "BC817-25,215",
+      "package": "SOT-23",
+      "library_type": "Extended",
+      "stock_on_hand": 13229,
+      "orderable_qty": 12099,
+      "jlc_url": "https://jlcpcb.com/partdetail/Nexperia-BC81725215/C39828",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C39828.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241028_Nexperia-BC817-25-215_C39828.pdf",
+      "source_sha256": "eeb7f06dfb8b76a5ab82e973c4b3151860b7f2dfb8bfcfca4b8c688ca59eb3a1",
+      "cpl_rotation_offset_deg": 180,
+      "orientation_reference": {
+        "url": "https://easyeda.com/api/products/C39828/components?version=6.4.19.5",
+        "footprint_uuid": "b3b82869fa924bae820e3a6cfb44d689",
+        "footprint_name": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+        "zero_rotation_pads_mm_y_down": {
+          "1": [
+            1.235075,
+            0.94996
+          ],
+          "2": [
+            1.235075,
+            -0.94996
+          ],
+          "3": [
+            -1.235075,
+            0.0
+          ]
+        }
+      }
+    },
+    "C54973433": {
+      "value": "SN74LVC1G04DBVR(AT)",
+      "manufacturer": "AOTE",
+      "mpn": "SN74LVC1G04DBVR(AT)",
+      "package": "SOT-23-5",
+      "library_type": "Extended",
+      "stock_on_hand": 7174,
+      "orderable_qty": 7169,
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C54973433",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C54973433.html",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/751b2ee913782d7ec0099af7024f037f.pdf?productCode=C54973433",
+      "source_sha256": "ac73563d3df594c87be3f061fb7c9a2ceb210eafa3487f9d38f229fa78d39ca7",
+      "cpl_rotation_offset_deg": 180,
+      "orientation_basis": "AOTE datasheet pin numbering matches SOT-23-5. 180 degree JLC supplier-zero correction assumed from this package convention; verify U1 in JLC assembly preview (exact supplier library unavailable).",
+      "orientation_preview_required": true
+    },
+    "C48586730": {
+      "value": "TPZTLV431AFTA",
+      "manufacturer": "TECH PUBLIC",
+      "mpn": "TPZTLV431AFTA",
+      "package": "SOT-23",
+      "library_type": "Extended",
+      "stock_on_hand": 1911,
+      "orderable_qty": 1644,
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C48586730",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C48586730.html",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/66a33604c42169ae22a2daeefd871b8c.pdf?productCode=C48586730",
+      "source_sha256": "dd464e2086adee6b8454901522ee2f99d029a2d755ab9e792628e1f55a383436",
+      "cpl_rotation_offset_deg": 180,
+      "orientation_reference": {
+        "url": "https://easyeda.com/api/products/C48586730/components?version=6.4.19.5",
+        "footprint_uuid": "bade90667a6e4731855e9a223387b8a6",
+        "footprint_name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "zero_rotation_pads_mm_y_down": {
+          "1": [
+            0.999998,
+            0.94996
+          ],
+          "2": [
+            0.999998,
+            -0.94996
+          ],
+          "3": [
+            -0.999998,
+            0.0
+          ]
+        }
+      }
+    },
+    "C25091": {
+      "value": "220",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF2200TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 1400723,
+      "orderable_qty": 1197528,
+      "jlc_url": "https://jlcpcb.com/partdetail/UNIROYALUniroyalElec-0402WGF2200TCE/C25091",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25091.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF2200TCE_C25091.pdf",
+      "source_sha256": "ebf85486bf567a2ec54199958b9a56d66862fbf0230111add4c04fa5a120417d",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C52923": {
+      "value": "1u",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05A105KA5NQNC",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 10798114,
+      "orderable_qty": 8444571,
+      "jlc_url": "https://jlcpcb.com/partdetail/SamsungElectroMechanics-CL05A105KA5NQNC/C52923",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C52923.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf",
+      "source_sha256": "7f6fac6151cb147f45ef29067b70339d658027ef50307371798c4ceb0305931f",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C11702": {
+      "value": "1k",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF1001TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 24951653,
+      "orderable_qty": 21477063,
+      "jlc_url": "https://jlcpcb.com/partdetail/UNIROYALUniroyalElec-0402WGF1001TCE/C11702",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C11702.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf",
+      "source_sha256": "5d7868b7bb06a209252fc93ff04da8176193f14ac4cd52475537beef84587884",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C3040452": {
+      "value": "BAT54WS",
+      "manufacturer": "FUXINSEMI",
+      "mpn": "BAT54WS",
+      "package": "SOD-323",
+      "library_type": "Extended",
+      "stock_on_hand": 68217,
+      "orderable_qty": 67262,
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C3040452",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C3040452.html",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/e1cb8654e3c1892905e5735e2c2fdc32.pdf?productCode=C3040452",
+      "source_sha256": "086f5b5e2c08bc673987a86ffc3c91b6d0c158510a619f10f37e1ac0b711bda1",
+      "cpl_rotation_offset_deg": 0,
+      "orientation_reference": {
+        "url": "https://easyeda.com/api/products/C3040452/components?version=6.4.19.5",
+        "footprint_uuid": "cbc41e69a6ab4465bf0454b30546c193",
+        "footprint_name": "SOD-323_L1.7-W1.3-LS2.6-RD-1",
+        "zero_rotation_pads_mm_y_down": {
+          "1": [
+            -1.139952,
+            0.0
+          ],
+          "2": [
+            1.139952,
+            0.0
+          ]
+        }
+      }
+    },
+    "C25076": {
+      "value": "100",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF1000TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 8938076,
+      "orderable_qty": 7640991,
+      "jlc_url": "https://jlcpcb.com/partdetail/UNIROYALUniroyalElec-0402WGF1000TCE/C25076",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25076.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF1000TCE_C25076.pdf",
+      "source_sha256": "b37897bef07b94c8d61d10ed4b1da5518884de4889a0ad331f83937a176c9994",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C25744": {
+      "value": "10k",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF1002TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 30764998,
+      "orderable_qty": 24787477,
+      "jlc_url": "https://jlcpcb.com/partdetail/UNIROYALUniroyalElec-0402WGF1002TCE/C25744",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25744.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf",
+      "source_sha256": "32e9e813de81ab7796d6049c1df5addfc1af75e79a5439c9b1c58feaf269ed8f",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C25130": {
+      "value": "680",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF6800TCE",
+      "package": "0402",
+      "library_type": "Extended",
+      "stock_on_hand": 279977,
+      "orderable_qty": 176437,
+      "jlc_url": "https://jlcpcb.com/partdetail/UNIROYALUniroyalElec-0402WGF6800TCE/C25130",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25130.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF6800TCE_C25130.pdf",
+      "source_sha256": "8b62c63b41cf492abb016ae84b9fde87ab963f50ff2471b102fde752fa86e168",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C25917": {
+      "value": "6.8k",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF6801TCE",
+      "package": "0402",
+      "library_type": "Extended",
+      "stock_on_hand": 914174,
+      "orderable_qty": 812205,
+      "jlc_url": "https://jlcpcb.com/partdetail/UNIROYALUniroyalElec-0402WGF6801TCE/C25917",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25917.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF6801TCE_C25917.pdf",
+      "source_sha256": "0e9e477fe75f4478142c5512ea7169b3a085d947944ea9c87231df681df06d8f",
+      "cpl_rotation_offset_deg": 0
+    },
+    "C8545": {
+      "value": "2N7002",
+      "manufacturer": "JSCJ",
+      "mpn": "2N7002",
+      "package": "SOT-23",
+      "library_type": "Basic",
+      "stock_on_hand": 5601095,
+      "orderable_qty": 5427074,
+      "lcsc_url": "https://www.lcsc.com/product-detail/C8545.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C8545",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/a141b8bd86b14475955ac8c4d3eea0a8.pdf?productCode=C8545",
+      "source_sha256": "4902cfca241b73d881ca5e2ccf5451dfca9fae3b2327dd9960f5af3a32a60ca3",
+      "cpl_rotation_offset_deg": 180,
+      "orientation_reference": {
+        "url": "https://easyeda.com/api/products/C8545/components?version=6.4.19.5",
+        "footprint_uuid": "bade90667a6e4731855e9a223387b8a6",
+        "footprint_name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "zero_rotation_pads_mm_y_down": {
+          "1": [
+            0.999998,
+            0.94996
+          ],
+          "2": [
+            0.999998,
+            -0.94996
+          ],
+          "3": [
+            -0.999998,
+            0.0
+          ]
+        }
+      }
+    },
+    "C25079": {
+      "value": "120",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF1200TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 2757366,
+      "orderable_qty": 2594121,
+      "jlc_url": "https://jlcpcb.com/partdetail/0402WGF1200TCE/C25079",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25079.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF1200TCE_C25079.pdf",
+      "source_sha256": "53d3058a616a26278b587d460e550ba80eb7af66bd283b61cd43f643c4ebcf76",
+      "cpl_rotation_offset_deg": 0,
+      "checked_date": "2026-12-14"
+    },
+    "C25087": {
+      "value": "200",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF2000TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 1675488,
+      "orderable_qty": 1429345,
+      "jlc_url": "https://jlcpcb.com/partdetail/0402WGF2000TCE/C25087",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25087.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF2000TCE_C25087.pdf",
+      "source_sha256": "47fc11aa76886f429dd4b5361fe61d01bf8fa0d4529f1799b38845048a2d56be",
+      "cpl_rotation_offset_deg": 0,
+      "checked_date": "2026-12-14"
+    },
+    "C25905": {
+      "value": "5.1k",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF5101TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 9764364,
+      "orderable_qty": 8911957,
+      "jlc_url": "https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25905.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf",
+      "source_sha256": "d4eb2e9e3f3e6a5ad47e6b6fc2c723f48490c1dacaf10cdfe71d1b5bd30d01a3",
+      "cpl_rotation_offset_deg": 0,
+      "checked_date": "2026-12-14"
+    }
+  },
+  "assembly_sources": {
+    "C101": {
+      "carrier": "RX1",
+      "original_reference": "C1"
+    },
+    "Q101": {
+      "carrier": "RX1",
+      "original_reference": "Q1"
+    },
+    "C102": {
+      "carrier": "RX1",
+      "original_reference": "C2"
+    },
+    "Q102": {
+      "carrier": "RX1",
+      "original_reference": "Q2"
+    },
+    "U101": {
+      "carrier": "RX1",
+      "original_reference": "U1"
+    },
+    "U102": {
+      "carrier": "RX1",
+      "original_reference": "U2"
+    },
+    "R107": {
+      "carrier": "RX1",
+      "original_reference": "R7"
+    },
+    "C103": {
+      "carrier": "RX1",
+      "original_reference": "C3"
+    },
+    "R105": {
+      "carrier": "RX1",
+      "original_reference": "R5"
+    },
+    "R108": {
+      "carrier": "RX1",
+      "original_reference": "R8"
+    },
+    "D101": {
+      "carrier": "RX1",
+      "original_reference": "D1"
+    },
+    "R102": {
+      "carrier": "RX1",
+      "original_reference": "R2"
+    },
+    "R104": {
+      "carrier": "RX1",
+      "original_reference": "R4"
+    },
+    "R109": {
+      "carrier": "RX1",
+      "original_reference": "R9"
+    },
+    "R101": {
+      "carrier": "RX1",
+      "original_reference": "R1"
+    },
+    "R103": {
+      "carrier": "RX1",
+      "original_reference": "R3"
+    },
+    "Q103": {
+      "carrier": "RX1",
+      "original_reference": "Q3"
+    },
+    "R106": {
+      "carrier": "RX1",
+      "original_reference": "R6"
+    },
+    "C201": {
+      "carrier": "RX2",
+      "original_reference": "C1"
+    },
+    "Q201": {
+      "carrier": "RX2",
+      "original_reference": "Q1"
+    },
+    "C202": {
+      "carrier": "RX2",
+      "original_reference": "C2"
+    },
+    "Q202": {
+      "carrier": "RX2",
+      "original_reference": "Q2"
+    },
+    "U201": {
+      "carrier": "RX2",
+      "original_reference": "U1"
+    },
+    "U202": {
+      "carrier": "RX2",
+      "original_reference": "U2"
+    },
+    "R207": {
+      "carrier": "RX2",
+      "original_reference": "R7"
+    },
+    "C203": {
+      "carrier": "RX2",
+      "original_reference": "C3"
+    },
+    "R205": {
+      "carrier": "RX2",
+      "original_reference": "R5"
+    },
+    "R208": {
+      "carrier": "RX2",
+      "original_reference": "R8"
+    },
+    "D201": {
+      "carrier": "RX2",
+      "original_reference": "D1"
+    },
+    "R202": {
+      "carrier": "RX2",
+      "original_reference": "R2"
+    },
+    "R204": {
+      "carrier": "RX2",
+      "original_reference": "R4"
+    },
+    "R209": {
+      "carrier": "RX2",
+      "original_reference": "R9"
+    },
+    "R201": {
+      "carrier": "RX2",
+      "original_reference": "R1"
+    },
+    "R203": {
+      "carrier": "RX2",
+      "original_reference": "R3"
+    },
+    "Q203": {
+      "carrier": "RX2",
+      "original_reference": "Q3"
+    },
+    "R206": {
+      "carrier": "RX2",
+      "original_reference": "R6"
+    },
+    "C301": {
+      "carrier": "RX3",
+      "original_reference": "C1"
+    },
+    "Q301": {
+      "carrier": "RX3",
+      "original_reference": "Q1"
+    },
+    "C302": {
+      "carrier": "RX3",
+      "original_reference": "C2"
+    },
+    "Q302": {
+      "carrier": "RX3",
+      "original_reference": "Q2"
+    },
+    "U301": {
+      "carrier": "RX3",
+      "original_reference": "U1"
+    },
+    "U302": {
+      "carrier": "RX3",
+      "original_reference": "U2"
+    },
+    "R307": {
+      "carrier": "RX3",
+      "original_reference": "R7"
+    },
+    "C303": {
+      "carrier": "RX3",
+      "original_reference": "C3"
+    },
+    "R305": {
+      "carrier": "RX3",
+      "original_reference": "R5"
+    },
+    "R308": {
+      "carrier": "RX3",
+      "original_reference": "R8"
+    },
+    "D301": {
+      "carrier": "RX3",
+      "original_reference": "D1"
+    },
+    "R302": {
+      "carrier": "RX3",
+      "original_reference": "R2"
+    },
+    "R304": {
+      "carrier": "RX3",
+      "original_reference": "R4"
+    },
+    "R309": {
+      "carrier": "RX3",
+      "original_reference": "R9"
+    },
+    "R301": {
+      "carrier": "RX3",
+      "original_reference": "R1"
+    },
+    "R303": {
+      "carrier": "RX3",
+      "original_reference": "R3"
+    },
+    "Q303": {
+      "carrier": "RX3",
+      "original_reference": "Q3"
+    },
+    "R306": {
+      "carrier": "RX3",
+      "original_reference": "R6"
+    },
+    "C401": {
+      "carrier": "RX4",
+      "original_reference": "C1"
+    },
+    "Q401": {
+      "carrier": "RX4",
+      "original_reference": "Q1"
+    },
+    "C402": {
+      "carrier": "RX4",
+      "original_reference": "C2"
+    },
+    "Q402": {
+      "carrier": "RX4",
+      "original_reference": "Q2"
+    },
+    "U401": {
+      "carrier": "RX4",
+      "original_reference": "U1"
+    },
+    "U402": {
+      "carrier": "RX4",
+      "original_reference": "U2"
+    },
+    "R407": {
+      "carrier": "RX4",
+      "original_reference": "R7"
+    },
+    "C403": {
+      "carrier": "RX4",
+      "original_reference": "C3"
+    },
+    "R405": {
+      "carrier": "RX4",
+      "original_reference": "R5"
+    },
+    "R408": {
+      "carrier": "RX4",
+      "original_reference": "R8"
+    },
+    "D401": {
+      "carrier": "RX4",
+      "original_reference": "D1"
+    },
+    "R402": {
+      "carrier": "RX4",
+      "original_reference": "R2"
+    },
+    "R404": {
+      "carrier": "RX4",
+      "original_reference": "R4"
+    },
+    "R409": {
+      "carrier": "RX4",
+      "original_reference": "R9"
+    },
+    "R401": {
+      "carrier": "RX4",
+      "original_reference": "R1"
+    },
+    "R403": {
+      "carrier": "RX4",
+      "original_reference": "R3"
+    },
+    "Q403": {
+      "carrier": "RX4",
+      "original_reference": "Q3"
+    },
+    "R406": {
+      "carrier": "RX4",
+      "original_reference": "R6"
+    },
+    "R501": {
+      "carrier": "DRV",
+      "original_reference": "R1"
+    },
+    "R502": {
+      "carrier": "DRV",
+      "original_reference": "R2"
+    },
+    "Q504": {
+      "carrier": "DRV",
+      "original_reference": "Q4"
+    },
+    "R503": {
+      "carrier": "DRV",
+      "original_reference": "R3"
+    },
+    "Q503": {
+      "carrier": "DRV",
+      "original_reference": "Q3"
+    },
+    "R504": {
+      "carrier": "DRV",
+      "original_reference": "R4"
+    },
+    "Q501": {
+      "carrier": "DRV",
+      "original_reference": "Q1"
+    },
+    "Q502": {
+      "carrier": "DRV",
+      "original_reference": "Q2"
+    }
+  },
+  "manual_assembly": "Five sets of 16 individual carrier contacts; mechanical holes and fiducials excluded from BOM/CPL."
+}

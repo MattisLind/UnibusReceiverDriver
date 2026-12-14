@@ -1,0 +1,8 @@
+{
+  "simulator": "******\n** ngspice-47 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2026, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html\n******\n",
+  "model_sha256": "0a78d7940de9b41448a1a484e1f2a9eb407b4be93988cfbeff0609fcb0989215",
+  "date": "2026-11-28",
+  "transient_runs": 17,
+  "dc_runs": 5,
+  "limits": "Historical Fairchild family model, not exact CJ/JSMSEMI. Sensitivities are not production corners. Lumped loads, ideal ground and termination supply; no cable, reflections, PCB extraction or guaranteed 3.3 V on-resistance."
+}

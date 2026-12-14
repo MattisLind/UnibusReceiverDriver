@@ -1,0 +1,1672 @@
+{
+  "panel_mm": [
+    72.8,
+    70.0
+  ],
+  "board_mm": [
+    10.16,
+    22.86
+  ],
+  "gap_mm": 2,
+  "tab_width_mm": 4.2,
+  "mouse_bite_drill_mm": 0.5,
+  "mouse_bite_pitch_mm": 0.8,
+  "mouse_bite_offset_outside_board_mm": 0.6,
+  "rail_minimum_mm": 5,
+  "pcb_thickness_mm": 1,
+  "instances": [
+    {
+      "id": "RX1",
+      "source_pcb": "carrier/ReceiverCarrier16.kicad_pcb",
+      "x_mm": 7.0,
+      "y_mm": 23.57,
+      "reference_map": {
+        "Q1": "Q101",
+        "Q2": "Q102",
+        "Q3": "Q103",
+        "R1": "R101",
+        "R2": "R102",
+        "R3": "R103",
+        "R4": "R104",
+        "D1": "D101",
+        "R5": "R105",
+        "U1": "U101",
+        "R6": "R106",
+        "R7": "R107",
+        "R8": "R108",
+        "R9": "R109",
+        "U2": "U102",
+        "C1": "C101",
+        "C2": "C102",
+        "C3": "C103",
+        "J1": "J101"
+      },
+      "net_map": {
+        "+3V3": "/RX1_3V3",
+        "GND": "/RX1_GND",
+        "Net-(Q1-B)": "Net-(Q101-B)",
+        "Net-(Q1-E)": "Net-(Q101-E)",
+        "/BREF1": "/RX1_BREF1",
+        "/COL1": "/RX1_COL1",
+        "unconnected-(U1-NC-Pad1)": "unconnected-(U101-NC-Pad1)",
+        "/GATE1": "/RX1_GATE1",
+        "/OUT": "/RX1_OUT",
+        "Net-(U2-REF)": "Net-(U102-REF)",
+        "/VREF_1V483": "/RX1_VREF_1V483",
+        "/BUS": "/RX1_BUS",
+        "unconnected-(J1-Pin_2-Pad2)": "unconnected-(J101-Pin_2-Pad2)",
+        "unconnected-(J1-Pin_3-Pad3)": "unconnected-(J101-Pin_3-Pad3)",
+        "unconnected-(J1-Pin_4-Pad4)": "unconnected-(J101-Pin_4-Pad4)",
+        "unconnected-(J1-Pin_5-Pad5)": "unconnected-(J101-Pin_5-Pad5)",
+        "unconnected-(J1-Pin_6-Pad6)": "unconnected-(J101-Pin_6-Pad6)",
+        "unconnected-(J1-Pin_7-Pad7)": "unconnected-(J101-Pin_7-Pad7)",
+        "unconnected-(J1-Pin_9-Pad9)": "unconnected-(J101-Pin_9-Pad9)",
+        "unconnected-(J1-Pin_10-Pad10)": "unconnected-(J101-Pin_10-Pad10)",
+        "unconnected-(J1-Pin_12-Pad12)": "unconnected-(J101-Pin_12-Pad12)",
+        "unconnected-(J1-Pin_13-Pad13)": "unconnected-(J101-Pin_13-Pad13)",
+        "unconnected-(J1-Pin_14-Pad14)": "unconnected-(J101-Pin_14-Pad14)",
+        "unconnected-(J1-Pin_15-Pad15)": "unconnected-(J101-Pin_15-Pad15)"
+      }
+    },
+    {
+      "id": "RX2",
+      "source_pcb": "carrier/ReceiverCarrier16.kicad_pcb",
+      "x_mm": 19.16,
+      "y_mm": 23.57,
+      "reference_map": {
+        "Q1": "Q201",
+        "Q2": "Q202",
+        "Q3": "Q203",
+        "R1": "R201",
+        "R2": "R202",
+        "R3": "R203",
+        "R4": "R204",
+        "D1": "D201",
+        "R5": "R205",
+        "U1": "U201",
+        "R6": "R206",
+        "R7": "R207",
+        "R8": "R208",
+        "R9": "R209",
+        "U2": "U202",
+        "C1": "C201",
+        "C2": "C202",
+        "C3": "C203",
+        "J1": "J201"
+      },
+      "net_map": {
+        "+3V3": "/RX2_3V3",
+        "GND": "/RX2_GND",
+        "Net-(Q1-B)": "Net-(Q201-B)",
+        "Net-(Q1-E)": "Net-(Q201-E)",
+        "/BREF1": "/RX2_BREF1",
+        "/COL1": "/RX2_COL1",
+        "unconnected-(U1-NC-Pad1)": "unconnected-(U201-NC-Pad1)",
+        "/GATE1": "/RX2_GATE1",
+        "/OUT": "/RX2_OUT",
+        "Net-(U2-REF)": "Net-(U202-REF)",
+        "/VREF_1V483": "/RX2_VREF_1V483",
+        "/BUS": "/RX2_BUS",
+        "unconnected-(J1-Pin_2-Pad2)": "unconnected-(J201-Pin_2-Pad2)",
+        "unconnected-(J1-Pin_3-Pad3)": "unconnected-(J201-Pin_3-Pad3)",
+        "unconnected-(J1-Pin_4-Pad4)": "unconnected-(J201-Pin_4-Pad4)",
+        "unconnected-(J1-Pin_5-Pad5)": "unconnected-(J201-Pin_5-Pad5)",
+        "unconnected-(J1-Pin_6-Pad6)": "unconnected-(J201-Pin_6-Pad6)",
+        "unconnected-(J1-Pin_7-Pad7)": "unconnected-(J201-Pin_7-Pad7)",
+        "unconnected-(J1-Pin_9-Pad9)": "unconnected-(J201-Pin_9-Pad9)",
+        "unconnected-(J1-Pin_10-Pad10)": "unconnected-(J201-Pin_10-Pad10)",
+        "unconnected-(J1-Pin_12-Pad12)": "unconnected-(J201-Pin_12-Pad12)",
+        "unconnected-(J1-Pin_13-Pad13)": "unconnected-(J201-Pin_13-Pad13)",
+        "unconnected-(J1-Pin_14-Pad14)": "unconnected-(J201-Pin_14-Pad14)",
+        "unconnected-(J1-Pin_15-Pad15)": "unconnected-(J201-Pin_15-Pad15)"
+      }
+    },
+    {
+      "id": "RX3",
+      "source_pcb": "carrier/ReceiverCarrier16.kicad_pcb",
+      "x_mm": 31.32,
+      "y_mm": 23.57,
+      "reference_map": {
+        "Q1": "Q301",
+        "Q2": "Q302",
+        "Q3": "Q303",
+        "R1": "R301",
+        "R2": "R302",
+        "R3": "R303",
+        "R4": "R304",
+        "D1": "D301",
+        "R5": "R305",
+        "U1": "U301",
+        "R6": "R306",
+        "R7": "R307",
+        "R8": "R308",
+        "R9": "R309",
+        "U2": "U302",
+        "C1": "C301",
+        "C2": "C302",
+        "C3": "C303",
+        "J1": "J301"
+      },
+      "net_map": {
+        "+3V3": "/RX3_3V3",
+        "GND": "/RX3_GND",
+        "Net-(Q1-B)": "Net-(Q301-B)",
+        "Net-(Q1-E)": "Net-(Q301-E)",
+        "/BREF1": "/RX3_BREF1",
+        "/COL1": "/RX3_COL1",
+        "unconnected-(U1-NC-Pad1)": "unconnected-(U301-NC-Pad1)",
+        "/GATE1": "/RX3_GATE1",
+        "/OUT": "/RX3_OUT",
+        "Net-(U2-REF)": "Net-(U302-REF)",
+        "/VREF_1V483": "/RX3_VREF_1V483",
+        "/BUS": "/RX3_BUS",
+        "unconnected-(J1-Pin_2-Pad2)": "unconnected-(J301-Pin_2-Pad2)",
+        "unconnected-(J1-Pin_3-Pad3)": "unconnected-(J301-Pin_3-Pad3)",
+        "unconnected-(J1-Pin_4-Pad4)": "unconnected-(J301-Pin_4-Pad4)",
+        "unconnected-(J1-Pin_5-Pad5)": "unconnected-(J301-Pin_5-Pad5)",
+        "unconnected-(J1-Pin_6-Pad6)": "unconnected-(J301-Pin_6-Pad6)",
+        "unconnected-(J1-Pin_7-Pad7)": "unconnected-(J301-Pin_7-Pad7)",
+        "unconnected-(J1-Pin_9-Pad9)": "unconnected-(J301-Pin_9-Pad9)",
+        "unconnected-(J1-Pin_10-Pad10)": "unconnected-(J301-Pin_10-Pad10)",
+        "unconnected-(J1-Pin_12-Pad12)": "unconnected-(J301-Pin_12-Pad12)",
+        "unconnected-(J1-Pin_13-Pad13)": "unconnected-(J301-Pin_13-Pad13)",
+        "unconnected-(J1-Pin_14-Pad14)": "unconnected-(J301-Pin_14-Pad14)",
+        "unconnected-(J1-Pin_15-Pad15)": "unconnected-(J301-Pin_15-Pad15)"
+      }
+    },
+    {
+      "id": "RX4",
+      "source_pcb": "carrier/ReceiverCarrier16.kicad_pcb",
+      "x_mm": 43.480000000000004,
+      "y_mm": 23.57,
+      "reference_map": {
+        "Q1": "Q401",
+        "Q2": "Q402",
+        "Q3": "Q403",
+        "R1": "R401",
+        "R2": "R402",
+        "R3": "R403",
+        "R4": "R404",
+        "D1": "D401",
+        "R5": "R405",
+        "U1": "U401",
+        "R6": "R406",
+        "R7": "R407",
+        "R8": "R408",
+        "R9": "R409",
+        "U2": "U402",
+        "C1": "C401",
+        "C2": "C402",
+        "C3": "C403",
+        "J1": "J401"
+      },
+      "net_map": {
+        "+3V3": "/RX4_3V3",
+        "GND": "/RX4_GND",
+        "Net-(Q1-B)": "Net-(Q401-B)",
+        "Net-(Q1-E)": "Net-(Q401-E)",
+        "/BREF1": "/RX4_BREF1",
+        "/COL1": "/RX4_COL1",
+        "unconnected-(U1-NC-Pad1)": "unconnected-(U401-NC-Pad1)",
+        "/GATE1": "/RX4_GATE1",
+        "/OUT": "/RX4_OUT",
+        "Net-(U2-REF)": "Net-(U402-REF)",
+        "/VREF_1V483": "/RX4_VREF_1V483",
+        "/BUS": "/RX4_BUS",
+        "unconnected-(J1-Pin_2-Pad2)": "unconnected-(J401-Pin_2-Pad2)",
+        "unconnected-(J1-Pin_3-Pad3)": "unconnected-(J401-Pin_3-Pad3)",
+        "unconnected-(J1-Pin_4-Pad4)": "unconnected-(J401-Pin_4-Pad4)",
+        "unconnected-(J1-Pin_5-Pad5)": "unconnected-(J401-Pin_5-Pad5)",
+        "unconnected-(J1-Pin_6-Pad6)": "unconnected-(J401-Pin_6-Pad6)",
+        "unconnected-(J1-Pin_7-Pad7)": "unconnected-(J401-Pin_7-Pad7)",
+        "unconnected-(J1-Pin_9-Pad9)": "unconnected-(J401-Pin_9-Pad9)",
+        "unconnected-(J1-Pin_10-Pad10)": "unconnected-(J401-Pin_10-Pad10)",
+        "unconnected-(J1-Pin_12-Pad12)": "unconnected-(J401-Pin_12-Pad12)",
+        "unconnected-(J1-Pin_13-Pad13)": "unconnected-(J401-Pin_13-Pad13)",
+        "unconnected-(J1-Pin_14-Pad14)": "unconnected-(J401-Pin_14-Pad14)",
+        "unconnected-(J1-Pin_15-Pad15)": "unconnected-(J401-Pin_15-Pad15)"
+      }
+    },
+    {
+      "id": "DRV",
+      "source_pcb": "driver/DriverCarrier16.kicad_pcb",
+      "x_mm": 55.64,
+      "y_mm": 23.57,
+      "reference_map": {
+        "Q1": "Q501",
+        "R1": "R501",
+        "Q2": "Q502",
+        "R2": "R502",
+        "Q3": "Q503",
+        "R3": "R503",
+        "Q4": "Q504",
+        "R4": "R504",
+        "J1": "J501"
+      },
+      "net_map": {
+        "/IN1": "/DRV_IN1",
+        "GND": "/DRV_GND",
+        "/IN2": "/DRV_IN2",
+        "/IN4": "/DRV_IN4",
+        "/BUS4": "/DRV_BUS4",
+        "/IN3": "/DRV_IN3",
+        "/BUS3": "/DRV_BUS3",
+        "/BUS1": "/DRV_BUS1",
+        "/BUS2": "/DRV_BUS2",
+        "unconnected-(J1-Pin_1-Pad1)": "unconnected-(J501-Pin_1-Pad1)",
+        "unconnected-(J1-Pin_4-Pad4)": "unconnected-(J501-Pin_4-Pad4)",
+        "unconnected-(J1-Pin_6-Pad6)": "unconnected-(J501-Pin_6-Pad6)",
+        "unconnected-(J1-Pin_9-Pad9)": "unconnected-(J501-Pin_9-Pad9)",
+        "unconnected-(J1-Pin_11-Pad11)": "unconnected-(J501-Pin_11-Pad11)",
+        "unconnected-(J1-Pin_13-Pad13)": "unconnected-(J501-Pin_13-Pad13)",
+        "unconnected-(J1-Pin_16-Pad16)": "unconnected-(J501-Pin_16-Pad16)"
+      }
+    }
+  ],
+  "fiducials": [
+    [
+      3.85,
+      3.85
+    ],
+    [
+      68.95,
+      3.85
+    ],
+    [
+      3.85,
+      66.15
+    ]
+  ],
+  "tooling_holes": [
+    [
+      3.85,
+      10,
+      2
+    ],
+    [
+      68.95,
+      10,
+      2
+    ],
+    [
+      3.85,
+      60.0,
+      2
+    ]
+  ],
+  "mouse_bites": [
+    [
+      10.48,
+      22.97,
+      0.5
+    ],
+    [
+      11.28,
+      22.97,
+      0.5
+    ],
+    [
+      12.08,
+      22.97,
+      0.5
+    ],
+    [
+      12.88,
+      22.97,
+      0.5
+    ],
+    [
+      13.68,
+      22.97,
+      0.5
+    ],
+    [
+      10.48,
+      47.03,
+      0.5
+    ],
+    [
+      11.28,
+      47.03,
+      0.5
+    ],
+    [
+      12.08,
+      47.03,
+      0.5
+    ],
+    [
+      12.88,
+      47.03,
+      0.5
+    ],
+    [
+      13.68,
+      47.03,
+      0.5
+    ],
+    [
+      22.64,
+      22.97,
+      0.5
+    ],
+    [
+      23.44,
+      22.97,
+      0.5
+    ],
+    [
+      24.240000000000002,
+      22.97,
+      0.5
+    ],
+    [
+      25.040000000000003,
+      22.97,
+      0.5
+    ],
+    [
+      25.840000000000003,
+      22.97,
+      0.5
+    ],
+    [
+      22.64,
+      47.03,
+      0.5
+    ],
+    [
+      23.44,
+      47.03,
+      0.5
+    ],
+    [
+      24.240000000000002,
+      47.03,
+      0.5
+    ],
+    [
+      25.040000000000003,
+      47.03,
+      0.5
+    ],
+    [
+      25.840000000000003,
+      47.03,
+      0.5
+    ],
+    [
+      34.8,
+      22.97,
+      0.5
+    ],
+    [
+      35.6,
+      22.97,
+      0.5
+    ],
+    [
+      36.4,
+      22.97,
+      0.5
+    ],
+    [
+      37.199999999999996,
+      22.97,
+      0.5
+    ],
+    [
+      38.0,
+      22.97,
+      0.5
+    ],
+    [
+      34.8,
+      47.03,
+      0.5
+    ],
+    [
+      35.6,
+      47.03,
+      0.5
+    ],
+    [
+      36.4,
+      47.03,
+      0.5
+    ],
+    [
+      37.199999999999996,
+      47.03,
+      0.5
+    ],
+    [
+      38.0,
+      47.03,
+      0.5
+    ],
+    [
+      46.96,
+      22.97,
+      0.5
+    ],
+    [
+      47.760000000000005,
+      22.97,
+      0.5
+    ],
+    [
+      48.56,
+      22.97,
+      0.5
+    ],
+    [
+      49.36,
+      22.97,
+      0.5
+    ],
+    [
+      50.160000000000004,
+      22.97,
+      0.5
+    ],
+    [
+      46.96,
+      47.03,
+      0.5
+    ],
+    [
+      47.760000000000005,
+      47.03,
+      0.5
+    ],
+    [
+      48.56,
+      47.03,
+      0.5
+    ],
+    [
+      49.36,
+      47.03,
+      0.5
+    ],
+    [
+      50.160000000000004,
+      47.03,
+      0.5
+    ],
+    [
+      59.12,
+      22.97,
+      0.5
+    ],
+    [
+      59.92,
+      22.97,
+      0.5
+    ],
+    [
+      60.72,
+      22.97,
+      0.5
+    ],
+    [
+      61.519999999999996,
+      22.97,
+      0.5
+    ],
+    [
+      62.32,
+      22.97,
+      0.5
+    ],
+    [
+      59.12,
+      47.03,
+      0.5
+    ],
+    [
+      59.92,
+      47.03,
+      0.5
+    ],
+    [
+      60.72,
+      47.03,
+      0.5
+    ],
+    [
+      61.519999999999996,
+      47.03,
+      0.5
+    ],
+    [
+      62.32,
+      47.03,
+      0.5
+    ]
+  ],
+  "route_apertures": [
+    [
+      [
+        5,
+        21.57
+      ],
+      [
+        9.98,
+        21.57
+      ],
+      [
+        9.98,
+        23.57
+      ],
+      [
+        7,
+        23.57
+      ],
+      [
+        7,
+        46.43
+      ],
+      [
+        9.98,
+        46.43
+      ],
+      [
+        9.98,
+        48.43
+      ],
+      [
+        5,
+        48.43
+      ]
+    ],
+    [
+      [
+        14.18,
+        21.57
+      ],
+      [
+        22.14,
+        21.57
+      ],
+      [
+        22.14,
+        23.57
+      ],
+      [
+        19.16,
+        23.57
+      ],
+      [
+        19.16,
+        46.43
+      ],
+      [
+        22.14,
+        46.43
+      ],
+      [
+        22.14,
+        48.43
+      ],
+      [
+        14.18,
+        48.43
+      ],
+      [
+        14.18,
+        46.43
+      ],
+      [
+        17.16,
+        46.43
+      ],
+      [
+        17.16,
+        23.57
+      ],
+      [
+        14.18,
+        23.57
+      ]
+    ],
+    [
+      [
+        26.340000000000003,
+        21.57
+      ],
+      [
+        34.3,
+        21.57
+      ],
+      [
+        34.3,
+        23.57
+      ],
+      [
+        31.32,
+        23.57
+      ],
+      [
+        31.32,
+        46.43
+      ],
+      [
+        34.3,
+        46.43
+      ],
+      [
+        34.3,
+        48.43
+      ],
+      [
+        26.340000000000003,
+        48.43
+      ],
+      [
+        26.340000000000003,
+        46.43
+      ],
+      [
+        29.32,
+        46.43
+      ],
+      [
+        29.32,
+        23.57
+      ],
+      [
+        26.340000000000003,
+        23.57
+      ]
+    ],
+    [
+      [
+        38.5,
+        21.57
+      ],
+      [
+        46.46,
+        21.57
+      ],
+      [
+        46.46,
+        23.57
+      ],
+      [
+        43.480000000000004,
+        23.57
+      ],
+      [
+        43.480000000000004,
+        46.43
+      ],
+      [
+        46.46,
+        46.43
+      ],
+      [
+        46.46,
+        48.43
+      ],
+      [
+        38.5,
+        48.43
+      ],
+      [
+        38.5,
+        46.43
+      ],
+      [
+        41.480000000000004,
+        46.43
+      ],
+      [
+        41.480000000000004,
+        23.57
+      ],
+      [
+        38.5,
+        23.57
+      ]
+    ],
+    [
+      [
+        50.660000000000004,
+        21.57
+      ],
+      [
+        58.62,
+        21.57
+      ],
+      [
+        58.62,
+        23.57
+      ],
+      [
+        55.64,
+        23.57
+      ],
+      [
+        55.64,
+        46.43
+      ],
+      [
+        58.62,
+        46.43
+      ],
+      [
+        58.62,
+        48.43
+      ],
+      [
+        50.660000000000004,
+        48.43
+      ],
+      [
+        50.660000000000004,
+        46.43
+      ],
+      [
+        53.64,
+        46.43
+      ],
+      [
+        53.64,
+        23.57
+      ],
+      [
+        50.660000000000004,
+        23.57
+      ]
+    ],
+    [
+      [
+        62.82,
+        21.57
+      ],
+      [
+        67.8,
+        21.57
+      ],
+      [
+        67.8,
+        48.43
+      ],
+      [
+        62.82,
+        48.43
+      ],
+      [
+        62.82,
+        46.43
+      ],
+      [
+        65.8,
+        46.43
+      ],
+      [
+        65.8,
+        23.57
+      ],
+      [
+        62.82,
+        23.57
+      ]
+    ]
+  ],
+  "components": [
+    {
+      "ref": "C101",
+      "original_ref": "C1",
+      "carrier": "RX1",
+      "value": "100n",
+      "x_mm": 14.61,
+      "y_mm": 37.539998999999995,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q101",
+      "original_ref": "Q1",
+      "carrier": "RX1",
+      "value": "BC817-25",
+      "x_mm": 12.079999999999998,
+      "y_mm": 26.469999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "C102",
+      "original_ref": "C2",
+      "carrier": "RX1",
+      "value": "100n",
+      "x_mm": 14.61,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q102",
+      "original_ref": "Q2",
+      "carrier": "RX1",
+      "value": "BC817-25",
+      "x_mm": 12.079999999999998,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U101",
+      "original_ref": "U1",
+      "carrier": "RX1",
+      "value": "SN74LVC1G04DBVR(AT)",
+      "x_mm": 12.079999999999998,
+      "y_mm": 38.86999900000001,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U102",
+      "original_ref": "U2",
+      "carrier": "RX1",
+      "value": "TPZTLV431AFTA",
+      "x_mm": 12.079999999999998,
+      "y_mm": 42.86999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R107",
+      "original_ref": "R7",
+      "carrier": "RX1",
+      "value": "220",
+      "x_mm": 14.61,
+      "y_mm": 42.61999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "C103",
+      "original_ref": "C3",
+      "carrier": "RX1",
+      "value": "1u",
+      "x_mm": 12.079999999999998,
+      "y_mm": 24.219999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R105",
+      "original_ref": "R5",
+      "carrier": "RX1",
+      "value": "1k",
+      "x_mm": 14.61,
+      "y_mm": 40.079999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R108",
+      "original_ref": "R8",
+      "carrier": "RX1",
+      "value": "1k",
+      "x_mm": 14.61,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 180.0,
+      "smt": true
+    },
+    {
+      "ref": "D101",
+      "original_ref": "D1",
+      "carrier": "RX1",
+      "value": "BAT54WS",
+      "x_mm": 12.079999999999998,
+      "y_mm": 32.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R102",
+      "original_ref": "R2",
+      "carrier": "RX1",
+      "value": "200",
+      "x_mm": 9.549999999999997,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R104",
+      "original_ref": "R4",
+      "carrier": "RX1",
+      "value": "100",
+      "x_mm": 9.549999999999997,
+      "y_mm": 32.459998999999996,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R109",
+      "original_ref": "R9",
+      "carrier": "RX1",
+      "value": "5.1k",
+      "x_mm": 9.549999999999997,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R101",
+      "original_ref": "R1",
+      "carrier": "RX1",
+      "value": "120",
+      "x_mm": 9.549999999999997,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R103",
+      "original_ref": "R3",
+      "carrier": "RX1",
+      "value": "680",
+      "x_mm": 14.61,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "J101",
+      "original_ref": "J1",
+      "carrier": "RX1",
+      "value": "DIP16_CARRIER",
+      "x_mm": 7.0,
+      "y_mm": 23.569998999999996,
+      "angle_deg": 0.0,
+      "smt": false
+    },
+    {
+      "ref": "Q103",
+      "original_ref": "Q3",
+      "carrier": "RX1",
+      "value": "BC817-25",
+      "x_mm": 12.079999999999998,
+      "y_mm": 35.269999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R106",
+      "original_ref": "R6",
+      "carrier": "RX1",
+      "value": "6.8k",
+      "x_mm": 14.61,
+      "y_mm": 34.999999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "C201",
+      "original_ref": "C1",
+      "carrier": "RX2",
+      "value": "100n",
+      "x_mm": 26.769999999999996,
+      "y_mm": 37.539998999999995,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q201",
+      "original_ref": "Q1",
+      "carrier": "RX2",
+      "value": "BC817-25",
+      "x_mm": 24.239999999999995,
+      "y_mm": 26.469999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "C202",
+      "original_ref": "C2",
+      "carrier": "RX2",
+      "value": "100n",
+      "x_mm": 26.769999999999996,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q202",
+      "original_ref": "Q2",
+      "carrier": "RX2",
+      "value": "BC817-25",
+      "x_mm": 24.239999999999995,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U201",
+      "original_ref": "U1",
+      "carrier": "RX2",
+      "value": "SN74LVC1G04DBVR(AT)",
+      "x_mm": 24.239999999999995,
+      "y_mm": 38.86999900000001,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U202",
+      "original_ref": "U2",
+      "carrier": "RX2",
+      "value": "TPZTLV431AFTA",
+      "x_mm": 24.239999999999995,
+      "y_mm": 42.86999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R207",
+      "original_ref": "R7",
+      "carrier": "RX2",
+      "value": "220",
+      "x_mm": 26.769999999999996,
+      "y_mm": 42.61999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "C203",
+      "original_ref": "C3",
+      "carrier": "RX2",
+      "value": "1u",
+      "x_mm": 24.239999999999995,
+      "y_mm": 24.219999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R205",
+      "original_ref": "R5",
+      "carrier": "RX2",
+      "value": "1k",
+      "x_mm": 26.769999999999996,
+      "y_mm": 40.079999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R208",
+      "original_ref": "R8",
+      "carrier": "RX2",
+      "value": "1k",
+      "x_mm": 26.769999999999996,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 180.0,
+      "smt": true
+    },
+    {
+      "ref": "D201",
+      "original_ref": "D1",
+      "carrier": "RX2",
+      "value": "BAT54WS",
+      "x_mm": 24.239999999999995,
+      "y_mm": 32.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R202",
+      "original_ref": "R2",
+      "carrier": "RX2",
+      "value": "200",
+      "x_mm": 21.709999999999994,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R204",
+      "original_ref": "R4",
+      "carrier": "RX2",
+      "value": "100",
+      "x_mm": 21.709999999999994,
+      "y_mm": 32.459998999999996,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R209",
+      "original_ref": "R9",
+      "carrier": "RX2",
+      "value": "5.1k",
+      "x_mm": 21.709999999999994,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R201",
+      "original_ref": "R1",
+      "carrier": "RX2",
+      "value": "120",
+      "x_mm": 21.709999999999994,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R203",
+      "original_ref": "R3",
+      "carrier": "RX2",
+      "value": "680",
+      "x_mm": 26.769999999999996,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "J201",
+      "original_ref": "J1",
+      "carrier": "RX2",
+      "value": "DIP16_CARRIER",
+      "x_mm": 19.159999999999997,
+      "y_mm": 23.569998999999996,
+      "angle_deg": 0.0,
+      "smt": false
+    },
+    {
+      "ref": "Q203",
+      "original_ref": "Q3",
+      "carrier": "RX2",
+      "value": "BC817-25",
+      "x_mm": 24.239999999999995,
+      "y_mm": 35.269999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R206",
+      "original_ref": "R6",
+      "carrier": "RX2",
+      "value": "6.8k",
+      "x_mm": 26.769999999999996,
+      "y_mm": 34.999999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "C301",
+      "original_ref": "C1",
+      "carrier": "RX3",
+      "value": "100n",
+      "x_mm": 38.93000000000001,
+      "y_mm": 37.539998999999995,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q301",
+      "original_ref": "Q1",
+      "carrier": "RX3",
+      "value": "BC817-25",
+      "x_mm": 36.400000000000006,
+      "y_mm": 26.469999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "C302",
+      "original_ref": "C2",
+      "carrier": "RX3",
+      "value": "100n",
+      "x_mm": 38.93000000000001,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q302",
+      "original_ref": "Q2",
+      "carrier": "RX3",
+      "value": "BC817-25",
+      "x_mm": 36.400000000000006,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U301",
+      "original_ref": "U1",
+      "carrier": "RX3",
+      "value": "SN74LVC1G04DBVR(AT)",
+      "x_mm": 36.400000000000006,
+      "y_mm": 38.86999900000001,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U302",
+      "original_ref": "U2",
+      "carrier": "RX3",
+      "value": "TPZTLV431AFTA",
+      "x_mm": 36.400000000000006,
+      "y_mm": 42.86999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R307",
+      "original_ref": "R7",
+      "carrier": "RX3",
+      "value": "220",
+      "x_mm": 38.93000000000001,
+      "y_mm": 42.61999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "C303",
+      "original_ref": "C3",
+      "carrier": "RX3",
+      "value": "1u",
+      "x_mm": 36.400000000000006,
+      "y_mm": 24.219999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R305",
+      "original_ref": "R5",
+      "carrier": "RX3",
+      "value": "1k",
+      "x_mm": 38.93000000000001,
+      "y_mm": 40.079999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R308",
+      "original_ref": "R8",
+      "carrier": "RX3",
+      "value": "1k",
+      "x_mm": 38.93000000000001,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 180.0,
+      "smt": true
+    },
+    {
+      "ref": "D301",
+      "original_ref": "D1",
+      "carrier": "RX3",
+      "value": "BAT54WS",
+      "x_mm": 36.400000000000006,
+      "y_mm": 32.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R302",
+      "original_ref": "R2",
+      "carrier": "RX3",
+      "value": "200",
+      "x_mm": 33.870000000000005,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R304",
+      "original_ref": "R4",
+      "carrier": "RX3",
+      "value": "100",
+      "x_mm": 33.870000000000005,
+      "y_mm": 32.459998999999996,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R309",
+      "original_ref": "R9",
+      "carrier": "RX3",
+      "value": "5.1k",
+      "x_mm": 33.870000000000005,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R301",
+      "original_ref": "R1",
+      "carrier": "RX3",
+      "value": "120",
+      "x_mm": 33.870000000000005,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R303",
+      "original_ref": "R3",
+      "carrier": "RX3",
+      "value": "680",
+      "x_mm": 38.93000000000001,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "J301",
+      "original_ref": "J1",
+      "carrier": "RX3",
+      "value": "DIP16_CARRIER",
+      "x_mm": 31.319999999999993,
+      "y_mm": 23.569998999999996,
+      "angle_deg": 0.0,
+      "smt": false
+    },
+    {
+      "ref": "Q303",
+      "original_ref": "Q3",
+      "carrier": "RX3",
+      "value": "BC817-25",
+      "x_mm": 36.400000000000006,
+      "y_mm": 35.269999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R306",
+      "original_ref": "R6",
+      "carrier": "RX3",
+      "value": "6.8k",
+      "x_mm": 38.93000000000001,
+      "y_mm": 34.999999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "C401",
+      "original_ref": "C1",
+      "carrier": "RX4",
+      "value": "100n",
+      "x_mm": 51.090001,
+      "y_mm": 37.539998999999995,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q401",
+      "original_ref": "Q1",
+      "carrier": "RX4",
+      "value": "BC817-25",
+      "x_mm": 48.560001,
+      "y_mm": 26.469999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "C402",
+      "original_ref": "C2",
+      "carrier": "RX4",
+      "value": "100n",
+      "x_mm": 51.090001,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q402",
+      "original_ref": "Q2",
+      "carrier": "RX4",
+      "value": "BC817-25",
+      "x_mm": 48.560001,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U401",
+      "original_ref": "U1",
+      "carrier": "RX4",
+      "value": "SN74LVC1G04DBVR(AT)",
+      "x_mm": 48.560001,
+      "y_mm": 38.86999900000001,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "U402",
+      "original_ref": "U2",
+      "carrier": "RX4",
+      "value": "TPZTLV431AFTA",
+      "x_mm": 48.560001,
+      "y_mm": 42.86999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R407",
+      "original_ref": "R7",
+      "carrier": "RX4",
+      "value": "220",
+      "x_mm": 51.090001,
+      "y_mm": 42.61999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "C403",
+      "original_ref": "C3",
+      "carrier": "RX4",
+      "value": "1u",
+      "x_mm": 48.560001,
+      "y_mm": 24.219999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R405",
+      "original_ref": "R5",
+      "carrier": "RX4",
+      "value": "1k",
+      "x_mm": 51.090001,
+      "y_mm": 40.079999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R408",
+      "original_ref": "R8",
+      "carrier": "RX4",
+      "value": "1k",
+      "x_mm": 51.090001,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 180.0,
+      "smt": true
+    },
+    {
+      "ref": "D401",
+      "original_ref": "D1",
+      "carrier": "RX4",
+      "value": "BAT54WS",
+      "x_mm": 48.560001,
+      "y_mm": 32.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R402",
+      "original_ref": "R2",
+      "carrier": "RX4",
+      "value": "200",
+      "x_mm": 46.030001,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R404",
+      "original_ref": "R4",
+      "carrier": "RX4",
+      "value": "100",
+      "x_mm": 46.030001,
+      "y_mm": 32.459998999999996,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R409",
+      "original_ref": "R9",
+      "carrier": "RX4",
+      "value": "5.1k",
+      "x_mm": 46.030001,
+      "y_mm": 45.569998999999996,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R401",
+      "original_ref": "R1",
+      "carrier": "RX4",
+      "value": "120",
+      "x_mm": 46.030001,
+      "y_mm": 27.379998999999998,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R403",
+      "original_ref": "R3",
+      "carrier": "RX4",
+      "value": "680",
+      "x_mm": 51.090001,
+      "y_mm": 29.919999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "J401",
+      "original_ref": "J1",
+      "carrier": "RX4",
+      "value": "DIP16_CARRIER",
+      "x_mm": 43.480001,
+      "y_mm": 23.569998999999996,
+      "angle_deg": 0.0,
+      "smt": false
+    },
+    {
+      "ref": "Q403",
+      "original_ref": "Q3",
+      "carrier": "RX4",
+      "value": "BC817-25",
+      "x_mm": 48.560001,
+      "y_mm": 35.269999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R406",
+      "original_ref": "R6",
+      "carrier": "RX4",
+      "value": "6.8k",
+      "x_mm": 51.090001,
+      "y_mm": 34.999999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R501",
+      "original_ref": "R1",
+      "carrier": "DRV",
+      "value": "10k",
+      "x_mm": 58.19,
+      "y_mm": 28.169999000000004,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "R502",
+      "original_ref": "R2",
+      "carrier": "DRV",
+      "value": "10k",
+      "x_mm": 58.19,
+      "y_mm": 32.269999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q504",
+      "original_ref": "Q4",
+      "carrier": "DRV",
+      "value": "2N7002",
+      "x_mm": 60.72,
+      "y_mm": 40.469999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R503",
+      "original_ref": "R3",
+      "carrier": "DRV",
+      "value": "10k",
+      "x_mm": 58.19,
+      "y_mm": 36.36999900000001,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q503",
+      "original_ref": "Q3",
+      "carrier": "DRV",
+      "value": "2N7002",
+      "x_mm": 60.72,
+      "y_mm": 36.36999900000001,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "R504",
+      "original_ref": "R4",
+      "carrier": "DRV",
+      "value": "10k",
+      "x_mm": 58.19,
+      "y_mm": 40.469999,
+      "angle_deg": 90.0,
+      "smt": true
+    },
+    {
+      "ref": "Q501",
+      "original_ref": "Q1",
+      "carrier": "DRV",
+      "value": "2N7002",
+      "x_mm": 60.72,
+      "y_mm": 28.169999000000004,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "Q502",
+      "original_ref": "Q2",
+      "carrier": "DRV",
+      "value": "2N7002",
+      "x_mm": 60.72,
+      "y_mm": 32.269999,
+      "angle_deg": 0.0,
+      "smt": true
+    },
+    {
+      "ref": "J501",
+      "original_ref": "J1",
+      "carrier": "DRV",
+      "value": "DIP16_CARRIER",
+      "x_mm": 55.64,
+      "y_mm": 23.569998999999996,
+      "angle_deg": 0.0,
+      "smt": false
+    }
+  ],
+  "revision": "D"
+}

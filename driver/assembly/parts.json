@@ -1,0 +1,67 @@
+{
+  "revision": "C",
+  "checked_date": "2026-11-28",
+  "minimum_orderable_selected": 10000,
+  "references": {
+    "Q1": "C8545",
+    "Q2": "C8545",
+    "Q3": "C8545",
+    "Q4": "C8545",
+    "R1": "C25744",
+    "R2": "C25744",
+    "R3": "C25744",
+    "R4": "C25744"
+  },
+  "parts": {
+    "C8545": {
+      "value": "2N7002",
+      "manufacturer": "JSCJ",
+      "mpn": "2N7002",
+      "package": "SOT-23",
+      "library_type": "Basic",
+      "stock_on_hand": 5601095,
+      "orderable_qty": 5427074,
+      "lcsc_url": "https://www.lcsc.com/product-detail/C8545.html",
+      "jlc_url": "https://jlcpcb.com/partdetail/part/C8545",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/a141b8bd86b14475955ac8c4d3eea0a8.pdf?productCode=C8545",
+      "source_sha256": "4902cfca241b73d881ca5e2ccf5451dfca9fae3b2327dd9960f5af3a32a60ca3",
+      "cpl_rotation_offset_deg": 180,
+      "orientation_reference": {
+        "url": "https://easyeda.com/api/products/C8545/components?version=6.4.19.5",
+        "footprint_uuid": "bade90667a6e4731855e9a223387b8a6",
+        "footprint_name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "zero_rotation_pads_mm_y_down": {
+          "1": [
+            0.999998,
+            0.94996
+          ],
+          "2": [
+            0.999998,
+            -0.94996
+          ],
+          "3": [
+            -0.999998,
+            0.0
+          ]
+        }
+      }
+    },
+    "C25744": {
+      "value": "10k",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF1002TCE",
+      "package": "0402",
+      "library_type": "Basic",
+      "stock_on_hand": 30764998,
+      "orderable_qty": 24787477,
+      "jlc_url": "https://jlcpcb.com/partdetail/UNIROYALUniroyalElec-0402WGF1002TCE/C25744",
+      "lcsc_url": "https://www.lcsc.com/product-detail/C25744.html",
+      "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf",
+      "source_sha256": "32e9e813de81ab7796d6049c1df5addfc1af75e79a5439c9b1c58feaf269ed8f",
+      "cpl_rotation_offset_deg": 0
+    }
+  },
+  "manual_assembly": {
+    "J1": "Sixteen individual socket contacts; pin 16 reserved for +3V3, electrically unused."
+  }
+}
